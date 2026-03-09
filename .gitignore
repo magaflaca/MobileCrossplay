@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+
+# TShock DLL references (not committed — copy from your TShock install)
+MobileCrossplay/lib/
+
+# Log files
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+RELEASE_NOTES_v1.0.0.md

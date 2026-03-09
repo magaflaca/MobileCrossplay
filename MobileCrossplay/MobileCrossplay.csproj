@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Target .NET 9 — requerido por TShock v6 -->
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Metadatos del ensamblado -->
+    <AssemblyName>MobileCrossplay</AssemblyName>
+    <RootNamespace>MobileCrossplay</RootNamespace>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Company>Gabu - ITB</Company>
+    <Product>MobileCrossplay para TShock v6</Product>
+    <Description>Plugin que permite a clientes móviles Terraria 1.4.5.x conectarse a un servidor 1.4.5.5</Description>
+
+    <!--
+      NO copiar las DLLs de referencia al output — el servidor ya las tiene.
+      Solo queremos el MobileCrossplay.dll resultante.
+    -->
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+
+    <!-- Directorio de salida: bin\Release\net9.0\ -->
+    <OutputPath>bin\$(Configuration)\$(TargetFramework)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+
+  </PropertyGroup>
+
+  <!--
+    Referencias a las DLLs reales ubicadas en lib\ dentro del repositorio.
+    Los nombres de Include reflejan el identity esperado por el compilador,
+    mientras que HintPath apunta al nombre de archivo real en "lib\".
+  -->
+  <ItemGroup>
+    <Reference Include="TShockAPI">
+      <HintPath>lib\TShockAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="TerrariaServerAPI">
+      <HintPath>lib\TerrariaServer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="OTAPI">
+      <HintPath>lib\OTAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
