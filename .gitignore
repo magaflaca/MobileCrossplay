@@ -15,9 +15,6 @@ packages/
 project.lock.json
 project.assets.json
 
-# TShock DLL references (not committed — copy from your TShock install)
-MobileCrossplay/lib/
-
 # Log files
 *.log
 
@@ -26,3 +23,4 @@ MobileCrossplay/lib/
 Thumbs.db
 
 RELEASE_NOTES_v1.0.0.md
+RELEASE_NOTES_v1.0.1.md
